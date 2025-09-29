@@ -1,0 +1,33 @@
+# File: docker-compose.yml
+version: '3.8'
+
+services:
+  ollama:
+    image: ollama/ollama:latest
+    container_name: ollama
+    ports:
+      - "11434:11434"
+    volumes:
+      - ./ollama-data:/root/.ollama
+    restart: unless-stopped
+    command: ["serve"]
+
+  finops-app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: finops-app
+    ports:
+      - "8000:8000"
+      - "8501:8501"
+    environment:
+      - LLM_MODEL=${LLM_MODEL}
+      - OLLAMA_BASE_URL=${OLLAMA_BASE_URL}
+    volumes:
+      - ./data:/app/data
+      - ./finops_tips.md:/app/finops_tips.md
+      - ./app:/app/app
+      - ./streamlit_app.py:/app/streamlit_app.py
+    depends_on:
+      - ollama
+    # Remove the command line here to use the CMD from the Dockerfile

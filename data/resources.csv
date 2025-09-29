@@ -1,0 +1,8 @@
+# File: data/resources.csv
+resource_id,owner,env,tags_json
+vm-001,user_a,prod,"{""app"":""web"", ""team"":""backend""}"
+vm-002,user_a,prod,"{""app"":""web"", ""team"":""backend""}"
+storage-001,user_b,dev,"{""app"":""database""}"
+db-001,user_c,prod,"{""app"":""database"", ""team"":""data""}"
+vm-003,user_d,test,"{""app"":""web""}"
+vm-004,user_a,prod,"{""app"":""web"", ""team"":""backend""}"

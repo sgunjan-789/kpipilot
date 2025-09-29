@@ -1,0 +1,18 @@
+# File: data/billing.csv
+invoice_month,account_id,subscription,service,resource_group,resource_id,region,usage_qty,unit_cost,cost
+2025-05,acc-101,sub-1,Virtual Machines,rg-prod-web,vm-001,eastus,720.0,0.15,108.00
+2025-05,acc-101,sub-1,Virtual Machines,rg-prod-web,vm-002,eastus,720.0,0.15,108.00
+2025-05,acc-101,sub-2,Storage,rg-dev-storage,storage-001,westus,1000.0,0.01,10.00
+2025-05,acc-101,sub-2,Azure Database,rg-prod-db,db-001,eastus,720.0,0.25,180.00
+2025-05,acc-101,sub-1,Virtual Machines,rg-test-web,vm-003,eastus,100.0,0.15,15.00
+2025-06,acc-101,sub-1,Virtual Machines,rg-prod-web,vm-001,eastus,720.0,0.15,108.00
+2025-06,acc-101,sub-1,Virtual Machines,rg-prod-web,vm-002,eastus,720.0,0.15,108.00
+2025-06,acc-101,sub-2,Storage,rg-dev-storage,storage-001,westus,1000.0,0.01,10.00
+2025-06,acc-101,sub-2,Azure Database,rg-prod-db,db-001,eastus,720.0,0.25,180.00
+2025-06,acc-101,sub-1,Virtual Machines,rg-test-web,vm-003,eastus,100.0,0.15,15.00
+2025-07,acc-101,sub-1,Virtual Machines,rg-prod-web,vm-001,eastus,720.0,0.15,108.00
+2025-07,acc-101,sub-1,Virtual Machines,rg-prod-web,vm-002,eastus,720.0,0.15,108.00
+2025-07,acc-101,sub-2,Storage,rg-dev-storage,storage-001,westus,1000.0,0.01,10.00
+2025-07,acc-101,sub-2,Azure Database,rg-prod-db,db-001,eastus,720.0,0.25,180.00
+2025-07,acc-101,sub-1,Virtual Machines,rg-test-web,vm-003,eastus,100.0,0.15,15.00
+2025-07,acc-101,sub-1,Virtual Machines,rg-prod-web,vm-004,eastus,100.0,0.15,15.00
